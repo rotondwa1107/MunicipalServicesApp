@@ -1,0 +1,12 @@
+
+[
+    {
+        "Id": "11111111-2222-3333-4444-555555555555",
+        "Location": "123 Main St, Central",
+        "Category": "Roads",
+        "Description": "Large pothole outside #123",
+        "AttachmentPath": null,
+        "CreatedAt": "2025-09-06T12:30:45",
+        "Status": "Submitted"
+    }
+]
